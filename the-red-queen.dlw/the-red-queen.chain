@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1896
+slug  : the-red-queen
+seal  : 07e17dc3256892c19126001da676f53c4dc378417a1712b880700e44d3dd1664
+prev  : 87fc59ab6ef92f671cd4f6b0e63ea360ee8a5fb290c64e739440fd775fe013d2
+link  : 185314111dfadc617eebc32bfe48952f1a815cae1fda106ccb9146b13bb69401
+head  : 30c838c7a7095e677e49b6119942256794424780f5dab01042fa7e6124cada40
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
